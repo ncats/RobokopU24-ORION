@@ -18,7 +18,7 @@ pyoxigraph==0.3.22
 curies==0.7.9
 prefixmaps==0.2.4
 bmt==1.4.3
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 polars==1.19.0
 celery==5.4.0
 redis==5.2.1
